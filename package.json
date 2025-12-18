@@ -1,0 +1,26 @@
+{
+  "name": "inventario-ts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && electron ."
+  },
+  "keywords": [],
+  "author": "Cuauhtemoc Mojica <cuauhtemocmojica@gmail.com>",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "better-sqlite3": "^12.5.0",
+    "electron": "^39.2.7",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/electron": "^1.4.38"
+  },
+  "eslintConfig": {
+    "extends": "standard"
+  }
+}
